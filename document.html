@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JS Fundamentals</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            color: #fff;
+            background-color: #282828;
+            font-family: "Courier New", Courier, monospace;
+            text-align: center;
+            padding: 50px;
+            font-size: 1.2em;
+            line-height: 1.5;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin: 0 0 15px;
+        }
+
+        p {
+            font-size: 1.2em;
+            margin-top: 0;
+        }
+
+        .code-block-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            margin-bottom: 50px;
+        }
+
+        .code-block {
+            padding: 15px;
+            background-color: #3c3c3c;
+            border: 1px solid #5e5e5e;
+            border-radius: 10px;
+        }
+
+        .code-block h3 {
+            margin-top: 0;
+            margin-bottom: 10px;
+        }
+
+        .code-block p {
+            font-size: 0.875em;
+            margin: 10px 0;
+        }
+
+        code {
+            color: goldenrod;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        #keyValueOutput {
+            font-size: 3rem;
+            font-weight: 600;
+            font-family: "Tahoma", sans-serif;
+        }
+
+        #fileValueButton,
+        #submitButton {
+            padding: 12px 15px;
+            font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+            letter-spacing: .8px;
+            background-color: seagreen;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1rem;
+            margin-top: 10px;
+            transition: all 0.3s ease;
+        }
+
+        #fileValueButton:hover {
+            background-color: #282828;
+        }
+
+        #inputForm {
+            width: 100%;
+            padding: 20px;
+            margin: 0 auto;
+            border: 1px solid #5e5e5e;
+            border-radius: 8px;
+        }
+
+        #inputForm input,
+        #inputCounter {
+            display: block;
+            margin-bottom: 10px;
+            height: 40px;
+            width: 100%;
+            border: 1px solid #5e5e5e;
+            border-radius: 8px;
+            padding: 0 10px;
+            font-size: 1rem;
+            font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+            letter-spacing: .8px;
+            margin-bottom: 10px;
+        }
+
+        .forminfocard {
+            width: 100%;
+            margin: 0 auto;
+            border: 1px solid #5e5e5e;
+            border-radius: 8px;
+            padding: 20px;
+            text-align: left;
+        }
+
+        .forminfocard .userprofilepicture {
+            height: 80px;
+            width: 80px;
+            border-radius: 50%;
+            overflow: hidden;
+            margin-bottom: 15px;
+        }
+
+        .forminfocard .userprofilepicture img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 10px;
+        }
+
+        .forminfocard h5 {
+            margin: 5px 0;
+        }
+
+        .forminfocard h5 span {
+            font-weight: normal;
+        }
+
+        .mouseover-output {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 200px;
+            width: 400px;
+            border: 1px solid #5e5e5e;
+            border-radius: 8px;
+            margin-top: 10px;
+            margin-bottom: 10px;
+            text-align: center;
+            background-color: #282828;
+            margin: 0 auto;
+        }
+
+        .mousemovecursor {
+            position: absolute;
+            height: 30px;
+            width: 30px;
+            border-radius: 50%;
+            background-color: #ab3b3b;
+            transition: all cubic-bezier(0.19, 1, 0.22, 1) .2s;
+            z-index: 1000;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>JS Fundamentals</h1>
+    <p>
+        JavaScript is a programming language that allows you to implement complex
+        features on web pages.
+    </p>
+
+    <!-- DOM Methods Information -->
+    <div style="text-align: left">
+        <h2>1. Document Object Model Information</h2>
+    </div>
+    <div class="code-block-container">
+        <div class="code-block">
+            <h3>Document Object Model</h3>
+            <p>
+                DOM is the Document Object Model. It is a programming interface for
+                HTML and XML documents. It represents the page so that programs can
+                change the document structure, style, and content. The DOM represents
+                the document as nodes and objects; that way, programming languages can
+                interact with the page.
+            </p>
+            <code> let doc = document; </code>
+        </div>
+        <div class="code-block">
+            <h3>Document getElementById</h3>
+            <p>
+                The getElementById method is used to access the element of the
+                document with the given id.
+            </p>
+            <code> let element = document.getElementById(id); </code>
+        </div>
+        <div class="code-block">
+            <h3>Document getElementsByClassName</h3>
+            <p>
+                The getElementsByClassName method is used to access the elements of
+                the document with the given class name.
+            </p>
+            <code>
+          let elements = document.getElementsByClassName(className);
+        </code>
+        </div>
+        <div class="code-block">
+            <h3>Document querySelector</h3>
+            <p>
+                The querySelector method is used to access the element of the document
+                with the given selector. In this case we select the first element with
+                the given selector.
+            </p>
+            <code> let element = document.querySelector(selector); </code>
+        </div>
+        <div class="code-block">
+            <h3>Document querySelectorAll</h3>
+            <p>
+                The querySelectorAll method is used to access the elements of the
+                document with the given selector. In this case we select all the
+                elements with the given selector.
+            </p>
+            <code> let elements = document.querySelectorAll(selector); </code>
+        </div>
+        <div class="code-block">
+            <h3>innerText method</h3>
+            <p>
+                The innerText method is used to access the text content of the
+                element. This method change the text content of the element.
+            </p>
+            <code> let text = element.innerText; </code>
+        </div>
+        <div class="code-block">
+            <h3>textContent method</h3>
+            <p>
+                The textContent method is used to access the text content of the
+                element. This method change the text content of the element.
+            </p>
+            <code> let text = element.textContent; </code>
+        </div>
+        <div class="code-block">
+            <h3>innerHTML method</h3>
+            <p>
+                The innerHTML method is used to access the HTML content of the
+                element. This method change the HTML content of the element.
+            </p>
+            <code> element.innerHTML = "New HTML"; </code>
+        </div>
+        <div class="code-block">
+            <h3>Get Attribute Method</h3>
+            <p>
+                The getAttribute method is used to access the attribute of the
+                element.
+            </p>
+            <code> let attribute = element.getAttribute(attributeName); </code>
+        </div>
+        <div class="code-block">
+            <h3>Set Attribute Method</h3>
+            <p>
+                The setAttribute method is used to set the attribute of the element.
+            </p>
+            <code> element.setAttribute(attributeName, attributeValue); </code>
+        </div>
+        <div class="code-block">
+            <h3>Remove Attribute Method</h3>
+            <p>
+                The removeAttribute method is used to remove the attribute of the
+                element.
+            </p>
+            <code> element.removeAttribute(attributeName); </code>
+        </div>
+        <div class="code-block">
+            <h3>Has Attribute Method</h3>
+            <p>
+                The hasAttribute method is used to check if the element has the
+                attribute.
+            </p>
+            <code> let hasAttribute = element.hasAttribute(attributeName); </code>
+        </div>
+        <div class="code-block">
+            <img src="" alt="Image" id="img" />
+            <a href="" id="a">Pinterest</a>
+            <button type="button" download="" id="btn">Click me</button>
+        </div>
+        <div class="code-block">
+            <h3>Create Element Method</h3>
+            <p>The createElement method is used to create a new element.</p>
+            <code> let element = document.createElement(tagName); </code>
+        </div>
+        <div class="code-block">
+            <h3>Append/Prepend Method</h3>
+            <p>
+                The append/prepend method is used to add a new element to the parent
+                element. When we use the append method, the new element will be added
+                to the end of the parent element. When we use the prepend method, the
+                new element will be added to the beginning of the parent element.
+            </p>
+            <code>
+          element.append(newElement); <br />
+          element.prepend(newElement);
+        </code>
+        </div>
+        <div class="code-block">
+            <h3>ClassList Method</h3>
+            <p>
+                The classList method is used to access the class list of the element.
+                In this case we add or remove the class from the element. The toggle
+                method is used to toggle the class of the element. The contains method
+                is used to check if the element has the class.
+            </p>
+            <code>
+          let classList = element.classList; <br />
+          classList.add(className); <br />
+          classList.remove(className); <br />
+          classList.toggle(className); <br />
+          classList.contains(className);
+        </code>
+        </div>
+        <div class="code-block">
+            <h3>Style Method</h3>
+            <p>
+                The style method is used to access the style of the element. In this
+                case we add the style to the element and apply it to the element.
+            </p>
+            <code>
+          element.style.backgroundColor = "red"; <br />
+          element.style.padding = "10px"; <br />
+          element.style.borderRadius = "5px"; <br
+        /></code>
+        </div>
+        <div class="code-block">
+            <ul>
+                <li>Apple</li>
+                <li>Banana</li>
+                <li>Cherry</li>
+                <li>Date</li>
+                <li>Elderberry</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Event Listeners Information -->
+    <div style="text-align: left">
+        <h2>2. Event Listeners Information</h2>
+    </div>
+    <div class="code-block-container">
+        <div class="code-block">
+            <h3>Event Listener</h3>
+            <p>
+                The event listener is a method to add the event listener to the
+                element. In this case we perform the action when the event is
+                triggered.
+            </p>
+            <code> element.addEventListener("event", function); </code>
+        </div>
+        <div class="code-block">
+            <h3>Add addEventListener</h3>
+            <p>
+                The addEventListener method is used to add the event listener to the
+                element. In this case we add the event listener to the element and the
+                function to be executed when the event is triggered.
+            </p>
+            <code> element.addEventListener("event", function); </code>
+        </div>
+        <div class="code-block">
+            <h3>Remove Event Listener</h3>
+            <p>
+                The removeEventListener method is used to remove the event listener
+                from the element. In this case we remove the event listener from the
+                element and the function to be executed when the event is triggered.
+            </p>
+            <code> element.removeEventListener("event", function); </code>
+        </div>
+        <div class="code-block" style="width: 100%; grid-column: span 3;">
+            <button type="button" id="eventClickButton">Click me</button><br>
+            <div class="input-output">
+                <input type="text" id="inputValue" style="height: 20px; width: 150px;" />
+                <p style="margin: 5px 0;"> Output: <span id="inputValueOutput"></span></p>
+            </div>
+            <div class="select-output">
+                <label for="selectValue" id="selectValueLabel"
+                    style="display: block;text-transform: capitalize;margin-bottom: 5px;">Select Value</label>
+                <select name="selectValue" id="selectValue" style="height: 30px; width: 150px;">
+                    <option value="none" disabled selected>Select Value</option>
+                    <option value="apple">Apple</option>
+                    <option value="samsung">Samsung</option>
+                    <option value="xiomi">Xiomi</option>
+                    <option value="vivo">Vivo</option>
+                    <option value="oppo">Oppo</option>
+                    <option value="realme">Realme</option>
+                </select>
+                </select>
+            </div>
+            <div class="key-output">
+                <h2 id="keyValueOutput" style="margin: 5px 0;">Type any key</h2>
+            </div>
+            <div class="file-output">
+                <input type="file" id="fileValue" style="display: none;" />
+                <button type="button" id="fileValueButton">Select File</button>
+                <p id="fileValueOutput">No file selected</p>
+            </div>
+            <div class="mouseover-output" id="mouseoverValueOutput">
+                <h2 id="mouseoverValueOutput">Hover over me</h2>
+            </div>
+            <div class="input-counter-block" style="margin: 15px;">
+                <input type="text" id="inputCounter" placeholder="Type anything" style="max-width: 300px;margin: 0 auto 10px;">
+                <h3>Counter Left: <span id="counterLeft">20</span></h3>
+            </div>
+            <div id="formDetailsBlock"
+                style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px; margin: 25px auto 0; max-width: 800px;">
+                <form action="" id="inputForm">
+                    <input type="text" id="userProfile" placeholder="Profile Picture">
+                    <input type="text" id="userName" placeholder="Name" />
+                    <input type="email" id="userEmail" placeholder="Email" />
+                    <input type="tel" id="userPhone" placeholder="Phone">
+                    <input type="number" id="userAge" placeholder="Age">
+                    <input type="text" id="userAddress" placeholder="Address">
+                    <input type="text" id="userInfo" placeholder="Info">
+                    <input type="submit" value="Submit" id="submitButton" />
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="mousemovecursor" id="mouseMoveCursor"></div>
+    <script src="domScript.js"></script>
+</body>
+
+</html>

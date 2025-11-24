@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JS Fundamentals</title>
+    <style>
+      body {
+        color: #fff;
+        background-color: #282828;
+        font-family: "Courier New", Courier, monospace;
+        text-align: center;
+        padding: 50px;
+        font-size: 1.2em;
+        line-height: 1.5;
+        margin: 0;
+      }
+
+      h1 {
+        font-size: 2.5em;
+        margin: 0 0 15px;
+      }
+
+      p {
+        font-size: 1.2em;
+        margin-top: 0;
+      }
+
+      .code-block-container {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+        margin-bottom: 50px;
+      }
+
+      .code-block {
+        padding: 15px;
+        background-color: #3c3c3c;
+        border: 1px solid #5e5e5e;
+        border-radius: 10px;
+      }
+
+      .code-block h3 {
+        margin-top: 0;
+        margin-bottom: 10px;
+      }
+
+      .code-block p {
+        font-size: 0.875em;
+        margin: 10px 0;
+      }
+
+      code {
+        color: goldenrod;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1>JS Fundamentals</h1>
+    <p>
+      JavaScript is a programming language that allows you to implement complex
+      features on web pages.
+    </p>
+
+    <!-- Loops Information -->
+    <div style="text-align: left">
+      <h2>1. Loops Information</h2>
+    </div>
+    <div class="code-block-container">
+      <div class="code-block">
+        <h3>For Loop</h3>
+        <code> for (let i = 1; i <= 100; i++) { console.log(i); } </code>
+        <p>
+          Here we have used the for loop to print the numbers 1 to 100. In this
+          loop we have three things, First is the initialization, second is the
+          condition, and third is the increment. In this loop the we know that
+          what we want to do and how many times we want to do it.
+        </p>
+      </div>
+      <div class="code-block">
+        <h3>While Loop</h3>
+        <code> let j = 1; while (j <= 30) { console.log(j); j++; } </code>
+        <p>
+          Here we have used the while loop to print the numbers 1 to 30. In this
+          loop we have two things, First is the initialization, second is the
+          condition. In this loop we know that where we want to start and where
+          we want to stop and also also here we know that the condition is
+          checked before the code is executed.
+        </p>
+      </div>
+      <div class="code-block">
+        <h3>Do While Loop</h3>
+        <code> let k = 1; do { console.log(k); k++; } while (k <= 30); </code>
+        <p>
+          Here we have used the do while loop to print the numbers 1 to 30. In
+          this loop we have to know that the condition is checked after the code
+          is executed and also one time the code is executed even if the
+          condition is false.
+        </p>
+      </div>
+      <div class="code-block">
+        <h3>Loop Break</h3>
+        <code>
+          for (let l = 1; l <= 200; l++) { console.log(l); if (l === 11) break;
+          }
+        </code>
+        <p>
+          Here we have used the break statement to break the loop when the value
+          of l is 11.
+        </p>
+      </div>
+      <div class="code-block">
+        <h3>Loop Continue</h3>
+        <code>
+          for (let m = 1; m <= 20; m++) { if (m === 11) continue;
+          console.log(m); }
+        </code>
+        <p>
+          Here we have used the continue statement to skip the value of m when
+          the value of m is 11.
+        </p>
+      </div>
+    </div>
+
+    <!-- Functions Information -->
+    <div style="text-align: left">
+      <h2>2. Functions Information</h2>
+    </div>
+    <div class="code-block-container">
+      <div class="code-block">
+        <h3>Function Declaration</h3>
+        <p>
+          A function is a block of code designed to perform a particular task.
+          Functions are executed when "something" invokes them. A function
+          declaration is a function that is defined in a statement.
+        </p>
+        <code>
+          function functionName(parameters) <br />
+          { // code to be executed }
+        </code>
+      </div>
+      <div class="code-block">
+        <h3>Function Expression</h3>
+        <p>
+          A function expression is a function that is defined in a statement. In
+          this case we are using the let keyword to define the functionName
+          variable and then we are assigning a function to it.
+        </p>
+        <code>
+          let functionName = function(parameters) <br />
+          { // code to be executed }
+        </code>
+      </div>
+      <div class="code-block">
+        <h3>Arrow Function</h3>
+        <p>
+          An arrow function is a function that is defined in a statement. In
+          this case we are using the let keyword to define the functionName
+          variable and then we are assigning a function to it.
+        </p>
+        <code>
+          let functionName = (parameters) => { <br />
+          // code to be executed <br />
+          }
+        </code>
+      </div>
+      <div class="code-block">
+        <h3>Function Parameters</h3>
+        <p>
+          A function parameter is a variable that is used to pass data to a
+          function. In this case we are passing one or more than one parameter
+          to the function. The parameters are the values that are passed to the
+          function.
+        </p>
+        <code>
+          function functionName(parameter1, parameter2) <br />
+          { // code to be executed }
+        </code>
+      </div>
+      <div class="code-block">
+        <h3>Function Return</h3>
+        <p>
+          A function return is a value that is returned by a function. In this
+          case we are returning the value of the function.
+        </p>
+        <code>
+          function functionName(parameter1, parameter2) <br />
+          { return value; }
+        </code>
+      </div>
+      <div class="code-block">
+        <h3>Function Call</h3>
+        <p>
+          A function call is a way to invoke a function. In this case we are
+          calling the function.
+        </p>
+        <code> functionName(parameters); </code>
+      </div>
+      <div class="code-block">
+        <h3>Function Hoisting</h3>
+        <p>
+          A function hoisting is a way to invoke a function. In this case we are
+          calling the function. The hoisting is the process of moving the
+          function declaration to the top of the scope.
+        </p>
+        <code> functionName(parameters); </code>
+      </div>
+      <div class="code-block">
+        <h3>Function Scope</h3>
+        <p>
+          A function scope is a way to invoke a function. In this case we are
+          calling the function. The scope of a function is the context in which
+          the function is executed.
+        </p>
+        <code> functionName(parameters); </code>
+      </div>
+      <div class="code-block">
+        <h3>Function Closure</h3>
+        <p>
+          A closure is a function that has access to the outer function's scope,
+          variables, parameters, and arguments.
+        </p>
+        <code>
+          function funcationName() { <br />
+          let a = 10; <br />
+          return function () { return a; } <br />
+          }
+        </code>
+      </div>
+      <div class="code-block">
+        <h3>Function High Order</h3>
+        <p>
+          A function high order is a function that returns a function. In this
+          case we are returning the function.
+        </p>
+        <code>
+          function functionName(parameters) { <br />
+          return function () { <br />
+          // code to be executed <br />
+          } }
+        </code>
+      </div>
+    </div>
+
+    <!-- Array Information -->
+    <div style="text-align: left">
+      <h2>3. Array Information</h2>
+    </div>
+    <div class="code-block-container">
+      <div class="code-block">
+        <h3>Array Declaration</h3>
+        <p>
+          An array is a special variable that can hold more than one value at a
+          time. In this case we are declaring an array of numbers.
+        </p>
+        <code
+          >let arrayName = [value1, value2, value3, ...]; <br />
+          let arrayName = new Array(value1, value2, value3, ...);</code
+        >
+      </div>
+      <div class="code-block">
+        <h3>Array Methods</h3>
+        <p>
+          An array method is a way to manipulate the array. In this case we are
+          using the push, pop, shift, unshift, length, sort, reverse, slice,
+          splice, concat, and join methods.
+        </p>
+        <code>
+          (1) arrayName.push(value); (2) arrayName.pop(); (3) arrayName.shift();
+          (4) arrayName.unshift(value); (5) arrayName.length; (6)
+          arrayName.sort(); (7) arrayName.reverse(); (8) arrayName.slice(start,
+          end); (9) arrayName.splice(start, deleteCount, item1, item2, ...);
+          (10) arrayName.concat(array2, array3, ...); (11)
+          arrayName.join(separator);
+        </code>
+      </div>
+      <div class="code-block">
+        <h3>Array Access</h3>
+        <p>
+          An array access is a way to access the value of the array using index.
+        </p>
+        <code> arrayName[index]; </code>
+      </div>
+      <div class="code-block">
+        <h3>Array Iteration</h3>
+        <p>
+          An array iteration is a way to iterate over the array. In this case we
+          are using the for loop to iterate over the array.
+        </p>
+        <code>
+          for (let i = 0; i < arrayName.length; i++) { <br />
+          console.log(arrayName[i]); <br />
+          }
+        </code>
+      </div>
+      <div class="code-block">
+        <h3>Array Push Method</h3>
+        <p>
+          An array push method is a way to add a value to the end of the array.
+          In this case we add a new value in current array in the last index.
+        </p>
+        <code>
+          arrayName.push(value); <br />
+          result: [value1, value2, value3, value]
+        </code>
+      </div>
+      <div class="code-block">
+        <h3>Array Pop Method</h3>
+        <p>
+          An array pop method is a way to remove the last value of the array. In
+          this case we remove the last value of the array.
+        </p>
+        <code>
+          arrayName.pop(); <br />
+          result: [value1, value2, value3]
+        </code>
+      </div>
+      <div class="code-block">
+        <h3>Array Shift Method</h3>
+        <p>
+          An array shift method is a way to remove the first value of the array.
+          In this case we remove the first value of the array.
+        </p>
+        <code>
+          arrayName.shift(); <br />
+          result: [value2, value3, value]
+        </code>
+      </div>
+      <div class="code-block">
+        <h3>Array Unshift Method</h3>
+        <p>
+          An array unshift method is a way to add a value to the beginning of
+          the array. In this case we add a new value in current array in the
+          first index.
+        </p>
+        <code>
+          arrayName.unshift(value); <br />
+          result: [value, value1, value2, value3]
+        </code>
+      </div>
+      <div class="code-block">
+        <h3>Array Length Method</h3>
+        <p>
+          An array length method is a way to get the length of the array. In
+          this case we get the length of the array.
+        </p>
+        <code>
+          arrayName.length; <br />
+          result: 4
+        </code>
+      </div>
+      <div class="code-block">
+        <h3>Array Sort Method</h3>
+        <p>
+          An array sort method is a way to sort the array. In this case we sort
+          the array in ascending order or descending order.
+        </p>
+        <code>
+          arrayName.sort(); <br />
+          result: [value1, value2, value3, value]
+        </code>
+      </div>
+      <div class="code-block">
+        <h3>Array Reverse Method</h3>
+        <p>
+          An array reverse method is a way to reverse the array. In this case we
+          reverse the array.
+        </p>
+        <code>
+          arrayName.reverse(); <br />
+          result: [value, value3, value2, value1]
+        </code>
+      </div>
+      <div class="code-block">
+        <h3>Array Slice Method</h3>
+        <p>
+          An array slice method is a way to get a part of the array. In this
+          case we get a part of the array.
+        </p>
+        <code>
+          arrayName.slice(start, end); <br />
+          result: [value1, value2, value3]
+        </code>
+      </div>
+      <div class="code-block">
+        <h3>Array Splice Method</h3>
+        <p>
+          An array splice method is a way to remove a part of the array. In this
+          case we remove a part of the array.
+        </p>
+        <code>
+          arrayName.splice(start, deleteCount, item1, item2, ...); <br />
+          result: [value1, value2, value3]
+        </code>
+      </div>
+      <div class="code-block">
+        <h3>Array Concat Method</h3>
+        <p>
+          An array concat method is a way to concatenate two or more arrays. In
+          this case we concatenate two or more arrays.
+        </p>
+        <code>
+          arrayName.concat(array2, array3, ...); <br />
+          result: [value1, value2, value3, value4, value5]
+        </code>
+      </div>
+      <div class="code-block">
+        <h3>Array Join Method</h3>
+        <p>
+          An array join method is a way to join the array into a string. In this
+          case we join the array into a string.
+        </p>
+        <code>
+          arrayName.join(separator); <br />
+          result: "value1,value2,value3"
+        </code>
+      </div>
+      <div class="code-block">
+        <h3>Array ForEach Method</h3>
+        <p>
+          An array forEach method is a method to iterate over the each element
+          of the array. In this case we use the function with the value of the
+          each element of the array.
+        </p>
+        <code>
+          arrayName.forEach(function(value){ <br />
+          console.log(value); });
+        </code>
+      </div>
+      <div class="code-block">
+        <h3>Array Map Method</h3>
+        <p>
+          An array map method is a method to iterate over the each element of
+          the array. This method returns a new array.
+        </p>
+        <code>
+          arrayName.map(function(value){ <br />
+          return value; });
+        </code>
+      </div>
+      <div class="code-block">
+        <h3>Array Filter Method</h3>
+        <p>
+          An array filter method is a method to filter the array. This method
+          returns a new array. In this case we use the function with the value
+          of the each element of the array and return the value if the condition
+          is true.
+        </p>
+        <code>
+          arrayName.filter(function(value){ <br />
+          return value; });
+        </code>
+      </div>
+      <div class="code-block">
+        <h3>Array Reduce Method</h3>
+        <p>
+          An array reduce method is a method to reduce the array. This method
+          returns a new array. We used this method to get the sum of the array
+          in single value.
+        </p>
+        <code>
+          arrayName.reduce(function(acc, value){ <br />
+          return acc + value; });
+        </code>
+      </div>
+      <div class="code-block">
+        <h3>Array Find Method</h3>
+        <p>
+          An array find method is a method to find the first element of the
+          array. This method returns a new array. In this case we use the
+          function with the value of the each element of the array and return
+          the value if the condition is true.
+        </p>
+        <code>
+          arrayName.find(function(value){ <br />
+          return value; });
+        </code>
+      </div>
+      <div class="code-block">
+        <h3>Array Some Method</h3>
+        <p>
+          An array some method is a method to check if any element of the array
+          satisfies the condition. This method returns a new array. In this case
+          we use the function with the value of the each element of the array
+          and return the value if the condition is true.
+        </p>
+        <code>
+          arrayName.some(function(value){ <br />
+          return value; });
+        </code>
+      </div>
+      <div class="code-block">
+        <h3>Array Every Method</h3>
+        <p>
+          An array every method is a method to check if all elements of the
+          array satisfy the condition. This method returns a new array. In this
+          case we use the function with the value of the each element of the
+          array and return the value if the condition is true.
+        </p>
+        <code>
+          arrayName.every(function(value){ <br />
+          return value; });
+        </code>
+      </div>
+      <div class="code-block">
+        <h3>Array Destructuring Method</h3>
+        <p>
+          An array destructuring method is a method to destruct the array. This
+          method returns a new array. We used this method to get the value of
+          the each element of the array in the new variables.
+        </p>
+        <code>
+          let [a, b, c, d, e] = arrayName; <br />
+          console.log(a, b, c, d, e);
+        </code>
+      </div>
+      <div class="code-block">
+        <h3>Array Spread Operator Method</h3>
+        <p>
+          An array spread operator method is a method to spread the array. This
+          method returns a new array. This method is used we have to much value
+          and we want to add in the new array.
+        </p>
+        <code>
+          let [a, b, c, d, e] = [...arrayName]; <br />
+          console.log(a, b, c, d, e);
+        </code>
+      </div>
+    </div>
+
+    <!-- Storage Information -->
+    <div style="text-align: left">
+      <h2>4. Storage Information</h2>
+    </div>
+    <div class="code-block-container">
+      <div class="code-block">
+        <h3>Local Storage</h3>
+        <p>
+          Local storage is a way to store data in the browser. The data is
+          stored in the browser and it is not deleted when the browser window is
+          closed. We don't store array or object in the local storage that's why
+          we change it to string using the JSON.stringify() method.
+        </p>
+        <code>
+          localStorage.setItem("key", "value"); --- For store the data and
+          update the data localStorage.getItem("key"); --- For get the data
+          localStorage.removeItem("key"); --- For remove the data
+          localStorage.clear(); --- For clear the data JSON.stringify(array);
+          --- For convert the array to string JSON.parse(string); --- For
+          convert the string to array
+        </code>
+      </div>
+      <div class="code-block">
+        <h3>Session Storage</h3>
+        <p>
+          Session storage is a way to store data in the tab. The data is stored
+          in the tab and it is deleted when the tab is closed. This way stored
+          the data is for temprory purpose.
+        </p>
+        <code>
+          sessionStorage.setItem("key", "value"); sessionStorage.getItem("key");
+          sessionStorage.removeItem("key"); sessionStorage.clear();
+        </code>
+      </div>
+      <div class="code-block">
+        <h3>Cookie Storage</h3>
+        <p>
+          Cookies are a way to store data in the browser. The data is stored in
+          the browser and it is deleted when the tab is closed. We can set the
+          expiration date of the cookie.
+        </p>
+        <code> document.cookie = "key=value; expires=date; path=/"; </code>
+      </div>
+    </div>
+
+    <!-- Advanced JS Information -->
+    <div style="text-align: left">
+      <h2>5. Advanced JS Information</h2>
+    </div>
+    <div class="code-block-container">
+      <div class="code-block">
+        <h3>Lexical Scoping</h3>
+        <p>
+          Lexical scoping is a way to access the variables of the outer function
+          in the inner function. In this case we are accessing the variables of
+          the outer function in the inner function. In simple words "lexical
+          scope depends on where the variable is written in the code.”
+        </p>
+        <code> functionName(); </code>
+      </div>
+      <div class="code-block">
+        <h3>This Keyword</h3>
+        <p>
+          The this keyword is a way to access the variables of the outer
+          function in the inner function. In this case we are accessing the
+          variables of the outer function in the inner function.
+        </p>
+        <code> functionName(); </code>
+      </div>
+      <div class="code-block">
+        <h3>Constructor Function</h3>
+        <p>
+          The constructor function is a way to create a new object. In this case
+          we create a new object using the function.
+        </p>
+        <code>
+          function functionName(parameters) { this.property = value; } <br />
+          let objectName = new functionName(parameters); <br />
+          console.log(objectName);
+        </code>
+      </div>
+      <div class="code-block">
+        <h3>Prototype</h3>
+        <p>
+          The prototype is a way to add a new property to the object. This
+          property is added to the object and it is shared by all the objects of
+          the same type.
+        </p>
+        <code>
+          functionName.prototype.property = value; <br />
+          functionName.prototype.method = function() { <br />
+          // code to be executed <br />
+          } <br />
+          let objectName = new functionName(parameters); <br />
+          console.log(objectName); <br />
+          objectName.method();
+        </code>
+      </div>
+      <div class="code-block">
+        <h3>Prototype Inheritance</h3>
+        <p>
+          The prototype inheritance is a way to inherit the properties and
+          methods of the parent object to the child object.
+        </p>
+        <code>
+          functionName.prototype.property = value; <br />
+          functionName.prototype.method = function() { <br />
+          // code to be executed }<br />
+        </code>
+      </div>
+      <div class="code-block">
+        <h3>JS Class Constructor</h3>
+        <p>
+          The JS class constructor is a way to create a new object. In this case
+          we create a new object using the class.
+        </p>
+        <code>
+          class functionName { constructor(parameters) { this.property = value;
+          } } <br />
+          let objectName = new functionName(parameters); <br />
+          console.log(objectName);
+        </code>
+      </div>
+      <div class="code-block">
+        <h3>Class Extends and Super Keyword</h3>
+        <p>
+          The JS class extends and super keyword is a way to inherit the
+          properties and methods of the parent class to the child class. The
+          super keyword is used to call the constructor of the parent class.
+        </p>
+        <code>
+          class functionName extends parentFunctionName { <br />
+          constructor(parameters) { super(parameters); this.property = value; }
+          <br />
+          } <br />
+          let objectName = new functionName(parameters); <br />
+          console.log(objectName); objectName.method()
+        </code>
+      </div>
+      <div class="code-block">
+        <h3>Sync Code</h3>
+        <p>
+          The sync code is a code that is executed in sequence. In this case we
+          are executing the code in sequence.
+        </p>
+        <code>
+          function functionName() { <br />
+          // code to be executed <br />
+          }
+        </code>
+      </div>
+      <div class="code-block">
+        <h3>Async Code</h3>
+        <p>
+          The async code is excuted in a parallell way, means the code is
+          executed after some time.
+        </p>
+        <div></div>
+        <code>
+          function functionName() {setTimeout(() => { <br />
+          console.log("code to be executed"); <br />
+          }, timeout); <br />
+          }
+        </code>
+      </div>
+      <div class="code-block">
+        <h3>Calback Pattern</h3>
+        <p>
+          The callback pattern is a way to execute the code after the async code
+          is executed. In this case we add the parameter as a function into the
+          function and we call the function with the parameter.
+        </p>
+        <code>
+          function functionName(callback) { <br />
+          callback(); <br />
+          } <br />
+          functionName(function() { <br />
+          console.log("code to be executed"); <br />
+          });
+        </code>
+      </div>
+      <div class="code-block">
+        <h3>Callback Hell Pattern</h3>
+        <p>
+          The callback hell pattern is a way to execute the code after the async
+          code is executed. In this patterene we excuted the function with the
+          callback function and we call the function with the parameter.
+        </p>
+        <code>
+          function functionName(callback) { <br />
+          callback(function() { <br />
+          console.log("code to be executed"); <br />
+          }); <br />
+          } <br />
+          functionName(function(callback) { <br />
+          callback(); <br />
+          });
+        </code>
+      </div>
+      <div class="code-block">
+        <h3>Promises Pattern</h3>
+        <p>
+          The promises pattern is a way to handle the async code. In this case
+          we going into two states, one is resolved and one is rejected and our
+          code will be executed based on the state.
+        </p>
+        <code>
+          function functionName() { <br />
+          return new Promise((resolve, reject) => {}) <br />
+          setTimeout(() => {})}<br />
+        </code>
+      </div>
+      <div class="code-block">
+        <h3>Async Await Pattern</h3>
+        <p>
+          This Async Await Pattern is the modern way to handle the async code.
+          In this we use the async function and the await keyword to wait for
+          the promise to be resolved or rejected.
+        </p>
+        <code>
+          async function asyncAwaitPattern() { <br />
+          try { <br />
+          let result = await promise; <br />
+          console.log(result); } catch (error) { <br />
+          console.log(error); } <br />
+          } <br />
+          asyncAwaitPattern(); <br />
+        </code>
+      </div>
+    </div>
+
+    <!-- JS Design Patterns -->
+    <div style="text-align: left">
+      <h2>6. JS Design Patterns</h2>
+    </div>
+    <div class="code-block-container">
+      <div class="code-block">
+        <h3>Module Pattern (IIFE)</h3>
+        <p>
+          The module pattern is a way to create a function that is executed
+          immediately, in which pattern we mostly used for the private data. In
+          this case we use the IIFE pattern to create a function that is
+          executed immediately.
+        </p>
+        <code>
+          (function() { <br />
+          // code to be executed <br />
+          return { value, value2, }
+          <br />
+          })();
+        </code>
+      </div>
+      <div class="code-block">
+        <h3>Revealing Module Pattern</h3>
+        <p>
+          This patteren similar as module pattern but here we are using the
+          object name to access the data in return.
+        </p>
+        <code>
+          let letName = (function () { <br />
+          return { <br />
+          property: value, <br />
+          } <br />
+          })();
+        </code>
+      </div>
+      <div class="code-block">
+        <h3>Factory Function Pattern</h3>
+        <p>
+          The factory function pattern return the new object. In this pattern we
+          return the new object with the help of the function and also control
+          object creation through the function.
+        </p>
+        <code>
+          function functionName() { <br />
+          return { <br />
+          property: value, <br />
+          } <br />
+          }
+        </code>
+      </div>
+      <div class="code-block">
+        <h3>Observer Pattern</h3>
+        <p>
+          The observer pattern lets you define a subscription mechanism to
+          notify multiple objects about any events that happen to the object
+          they’re observing.
+        </p>
+        <code>
+          class ClassName { <br />
+          constructor () { <br />
+          // Write code here } <br />
+          function(){};<br />
+          function(){}; }
+        </code>
+      </div>
+    </div>
+
+    <!-- Debouncing & Throttling -->
+    <div style="text-align: left">
+      <h2>7. JS Debouncing & Throttling</h2>
+    </div>
+    <div class="code-block-container">
+      <div class="code-block">
+        <h3>Debouncing</h3>
+        <p>
+          Debouncing delays the execution of a function until a specified period
+          of inactivity has passed since the last time the event was triggered.
+        </p>
+        <code>
+          function debounce(func, delay) {<br />
+          let timeout;<br />
+          return function(...args) {<br />
+          const context = this;<br />
+          clearTimeout(timeout);<br />
+          timeout = setTimeout(() => func.apply(context, args), delay);<br />
+          };
+          <br />
+          }
+        </code>
+        <div class="input-block">
+          <input type="text" id="debounceInput" />
+        </div>
+      </div>
+      <div class="code-block">
+        <h3>Throttling</h3>
+        <p>
+          Throttling limits the rate at which a function can be called, ensuring
+          it executes at most once within a specified time interval, regardless
+          of how frequently the event is triggered.
+        </p>
+        <code>
+          function throttle(func, limit) { <br />
+          let inThrottle; <br />
+          return function(...args) { <br />
+          const context = this; <br />
+          if (!inThrottle) { <br />
+          func.apply(context, args); <br />
+          inThrottle = true; <br />
+          setTimeout(() => (inThrottle = false), limit); <br />
+          } <br />
+          }; <br />
+          }
+        </code>
+        <div class="input-block">
+          <input type="text" id="throttInput" />
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
